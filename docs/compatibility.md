@@ -23,9 +23,10 @@ available.
 | 1.36 | CI lane and local matrix | kind v0.33 / node v1.36.4 |
 | 1.37 | CI lane and local matrix | kind v0.33 / node v1.37.0 |
 
-Each lane runs the complete integration scenario for pull requests, pushes,
-scheduled builds, and manual workflow runs. Node images and the kind binary are
-checksum-pinned to the matching upstream kind release.
+The newest lane runs the complete integration scenario on pull requests and
+pushes to `main`. All four lanes run it on the monthly schedule and on manual
+workflow runs. Node images and the kind binary are checksum-pinned to the
+matching upstream kind release.
 
 ## Why one client release can span minors
 
