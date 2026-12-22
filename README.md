@@ -13,7 +13,7 @@ between minor releases while the project is in the 0.x series.
 ## Highlights
 
 - Typed clients for built-in resources and custom resources.
-- Generated Kubernetes 1.34–1.37 API packages, plus discovery and dynamic APIs.
+- Generated Kubernetes 1.34–1.38 API packages, plus discovery and dynamic APIs.
 - Watches, reflectors, indexed caches, work queues, controllers, and leader
   election.
 - Kubeconfig and in-cluster authentication, TLS, proxies, impersonation, and
@@ -54,7 +54,7 @@ and the local integration example.
 | Library | Purpose |
 | --- | --- |
 | `kube` | Configuration, transport, clients, discovery, caching, and controllers |
-| `kube.api.v1_34` … `kube.api.v1_37` | Versioned generated Kubernetes APIs |
+| `kube.api.v1_34` … `kube.api.v1_38` | Versioned generated Kubernetes APIs |
 | `kube.crd` | Typed custom resources and CRD generation |
 | `kube.ppx` | JSON codec and structural schema derivation |
 | `kube.test` | Deterministic client and controller testing |

@@ -11,7 +11,7 @@ and Rust's [kube runtime](https://docs.rs/kube/latest/kube/runtime/).
 
 | Capability | ocaml-kube | Go ecosystem | Rust `kube` |
 | --- | --- | --- | --- |
-| Typed built-ins | Pinned 1.34–1.37 packages | Official generated clientset | `k8s-openapi` feature-selected schema |
+| Typed built-ins | Pinned 1.34–1.38 packages | Official generated clientset | `k8s-openapi` feature-selected schema |
 | Dynamic discovery | Cached exact/preferred mapper | Discovery and dynamic clients | Dynamic `Api` and discovery |
 | LIST/WATCH cache | Reflector, indexes, shared typed cache | Informers and listers | Watcher, reflector, `Store` |
 | Level-triggered controller | Keyed dirty queue, workers, requeue | Workqueue/controller-runtime | `Controller` stream and `Action` |

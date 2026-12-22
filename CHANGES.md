@@ -4,6 +4,11 @@ All notable changes are recorded here. The project follows Semantic Versioning.
 
 ## Unreleased
 
+### Added
+
+- Add the `kube.api.v1_38` bindings generated from Kubernetes v1.38.0 and a
+  scheduled and manual kind integration lane for 1.38.
+
 ### Changed
 
 - Promote Kubernetes 1.37 to the regular compatibility matrix using the

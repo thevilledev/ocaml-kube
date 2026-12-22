@@ -8,3 +8,5 @@ api/v1_37/kube_api_v1_37.ml
 api/v1_37/kube_api_v1_37.mli
 codegen/fixtures/expected.ml
 codegen/fixtures/expected.mli
+api/v1_38/kube_api_v1_38.ml
+api/v1_38/kube_api_v1_38.mli
