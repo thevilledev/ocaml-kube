@@ -24,6 +24,7 @@
   kube.api.v1_35
   kube.api.v1_36
   kube.api.v1_37
+  kube.api.v1_38
   alcotest))
 
 (test

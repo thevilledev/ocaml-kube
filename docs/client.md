@@ -6,7 +6,7 @@ transport, rate limiting, cancellation, and error classification.
 
 ## Generated resources
 
-The `kube.api.v1_34` through `kube.api.v1_37` packages contain records,
+The `kube.api.v1_34` through `kube.api.v1_38` packages contain records,
 constructors, JSON codecs, and resource descriptors generated from pinned
 official OpenAPI specifications:
 

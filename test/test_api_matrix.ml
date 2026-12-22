@@ -30,7 +30,8 @@ let test_all_supported_minors () =
   check_registry "1.34" 58 Kube_api_v1_34.all_resources;
   check_registry "1.35" 58 Kube_api_v1_35.all_resources;
   check_registry "1.36" 60 Kube_api_v1_36.all_resources;
-  check_registry "1.37" 64 Kube_api_v1_37.all_resources
+  check_registry "1.37" 64 Kube_api_v1_37.all_resources;
+  check_registry "1.38" 64 Kube_api_v1_38.all_resources
 
 let () =
   Alcotest.run "generated API matrix"

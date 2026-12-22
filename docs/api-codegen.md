@@ -10,6 +10,7 @@ application opts into schema changes explicitly.
 | v1.35.6 | `kube.api.v1_35` | `Kube_api_v1_35` | 58 | 462 |
 | v1.36.2 | `kube.api.v1_36` | `Kube_api_v1_36` | 60 | 473 |
 | v1.37.0 | `kube.api.v1_37` | `Kube_api_v1_37` | 64 | 509 |
+| v1.38.0 | `kube.api.v1_38` | `Kube_api_v1_38` | 64 | 516 |
 
 ## Input and reproducibility
 
@@ -63,7 +64,7 @@ newer resource without losing fields should use `Kube.Dynamic`.
 ## Using a package
 
 ```ocaml
-module K8s = Kube_api_v1_37
+module K8s = Kube_api_v1_38
 module Deployments = Kube.Client.For (K8s.Apps_v1.Deployment)
 module Deployment_controller = Kube.Controller.Make (K8s.Apps_v1.Deployment)
 
@@ -90,7 +91,7 @@ codegen/update-kubernetes-api.sh all
 Regenerate one minor after changing its row:
 
 ```sh
-codegen/update-kubernetes-api.sh 1.37
+codegen/update-kubernetes-api.sh 1.38
 ```
 
 The script downloads immutable upstream documents, verifies every checksum,
