@@ -4,6 +4,8 @@ All notable changes are recorded here. The project follows Semantic Versioning.
 
 ## Unreleased
 
+## 0.2.0 - 2026-12-22
+
 ### Added
 
 - Add the `kube.api.v1_38` bindings generated from Kubernetes v1.38.0 and a
@@ -13,7 +15,8 @@ All notable changes are recorded here. The project follows Semantic Versioning.
 
 - Promote Kubernetes 1.37 to the regular compatibility matrix using the
   official kind v0.33 node image, so the complete integration scenario runs on
-  every pull request and push as well as scheduled builds.
+  every pull request and push to `main`. Scheduled and manual builds run the
+  full Kubernetes 1.34–1.38 matrix.
 
 ## 0.1.3 - 2026-09-09
 
